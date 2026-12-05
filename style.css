@@ -1,0 +1,211 @@
+body{
+    background-color: #C9C9C9;
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Courier New', monospace;
+}
+
+header{
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    background-color: #444545;
+    color: #B5FFE9;
+    text-align: left;
+    font-size: 30px;
+    padding: 0px;
+    margin:0px;
+}
+
+header h1{
+    margin: 0px;
+}
+
+header nav{
+    position: absolute;
+    top: 0px;
+    bottom: 0px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+header ul{
+    display: flex;
+    height: 100%;
+    gap: 50px;
+    list-style: none;
+    margin: 0px;
+    padding: 0px;
+}
+
+header li{
+    display: flex;
+    align-items: center;
+    background-color: #CEABB1;
+    padding: 10px 20px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+header li:hover{
+    background-color: #C5E0D8;
+}
+
+header a{
+    text-decoration: none;
+    color: #444545;
+}
+
+footer{
+    position: fixed;
+    bottom: 0;
+    background-color: #444545;
+    width: 100%;
+    color: #B5FFE9;
+    text-align: center;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+footer a{
+    text-decoration: none;
+    color: #B5FFE9;
+    font-style: italic;
+}
+
+h2{
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.game{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 40px 20px 100px;
+}
+
+.game-viewport{
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: min(80vw, 900px);
+    aspect-ratio: 16 / 9;
+    box-sizing: border-box;
+    overflow: hidden;
+    background-color: #444545;
+    color: #B5FFE9;
+}
+
+.image-hotspot{
+    position: absolute;
+    top: 43%;
+    left: 29%;
+    width: 35.5%;
+    height: 13%;
+    padding: 0px;
+    border: 0px;
+    background-color: transparent;
+    cursor: normal;
+}
+
+.image2-hotspot{
+    top: 72%;
+    left: 0px;
+    width: 42%;
+    height: 8%;
+}
+
+.image3-hotspot{
+    top: 36%;
+    left: 30%;
+    width: 40%;
+    height: 20%;
+}
+
+.game-viewport #game-placeholder{
+    margin: 0px;
+    padding: 0px;
+    text-align: center;
+}
+
+.game-viewport img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.game-controls{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+}
+
+.game-button{
+    border: 0px;
+    border-radius: 5px;
+    padding: 12px 20px;
+    background-color: #CEABB1;
+    color: #444545;
+    font: inherit;
+    cursor: pointer;
+}
+
+.game-button:hover{
+    background-color: #C5E0D8;
+}
+
+.game-button:focus-visible{
+    outline: 3px solid #444545;
+    outline-offset: 3px;
+}
+
+.instructions-dialog{
+    width: min(80vw, 520px);
+    box-sizing: border-box;
+    border: 3px solid #CEABB1;
+    border-radius: 8px;
+    padding: 24px;
+    background-color: #C9C9C9;
+    color: #444545;
+    font: inherit;
+}
+
+.instructions-dialog::backdrop{
+    background-color: rgb(0 0 0 / 60%);
+}
+
+.instructions-dialog h2{
+    margin-top: 0px;
+    font-size: 28px;
+}
+
+
+.resources-list{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-left: 0px;
+    padding-left: 0px;
+    text-align: left;
+    list-style: none;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.resources-list li{
+    background-color: #CEABB1;
+    padding: 10px 12px;
+}
+
+.resources-list li:hover{
+    background-color: #C5E0D8;
+}
+
+.resources-list a{
+    text-decoration: none;
+    color: #444545;
+}

@@ -1,0 +1,50 @@
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Bot Detective</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+    </head>
+    <body>
+        <header>
+            <h1>Bot Detective</h1>
+            <nav>
+            <ul>
+                <li><a href="bots.html">Play Now</a></li>
+                <li><a href="resources.html">Resources</a></li>
+            </ul>
+            </nav>
+        </header>
+        <main>
+            <section class="game" aria-label="Bot Detective game">
+                <div class="game-viewport" aria-label="Game image viewport">
+                    <h2 id="game-placeholder">Press play to begin</h2>
+                    <img id="game-image" alt="Randomly selected game image" hidden>
+                    <button class="image-hotspot" id="bot-comment-target" type="button" aria-label="Select the suspected bot comment" hidden></button>
+                    <button class="image-hotspot image2-hotspot" id="image2-comment-target" type="button" aria-label="Select the suspected bot comment in image 2" hidden></button>
+                    <button class="image-hotspot image3-hotspot" id="image3-comment-target" type="button" aria-label="Select the suspected bot comment in image 3" hidden></button>
+                </div>
+                <div class="game-controls">
+                    <button class="game-button" type="button" id="instructions">Instructions</button>
+                    <button class="game-button" type="button" id="start">Play</button>
+                </div>
+                <dialog class="instructions-dialog" id="instructions-dialog" aria-labelledby="instructions-title">
+                    <h2 id="instructions-title">How to Play</h2>
+                    <p>Try to find the likely bot-generated comment in each of the images. Good Luck!</p>
+                    <ul>
+                        <li>Press play to start or get a new image</li>
+                        <li>Click on the suspected bot content</li>
+                        <li>If you are right, you will get a pop-up congratulations!</li>
+                    </ul>
+                    <button class="game-button" type="button" id="close-instructions">Close</button>
+                </dialog>
+                <dialog class="instructions-dialog" id="congratulations-dialog" aria-labelledby="congratulations-title">
+                    <h2 id="congratulations-title">Congratulations!</h2>
+                    <p>You found the bot-generated comment.</p>
+                    <button class="game-button" type="button" id="close-congratulations">Continue</button>
+                </dialog>
+            </section>
+        </main>
+        <footer>&copy; Kevin Chumley <a href="mailto:kschumle@asu.edu">kschumle@asu.edu</a></footer>
+    </body>    
+</html>
